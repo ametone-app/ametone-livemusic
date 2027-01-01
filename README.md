@@ -1,9 +1,30 @@
-# ametone-livemusic
+# Live Music Archive for Ametone
 
-The Live Music Archive for [Ametone](https://github.com/ametone-app/Ametone). Search archive.org's concert recordings from Ametone's Import tab, or paste the link of a show or one of its songs. A show's link lists its songs to pick from (Ametone 2026.12.5 and later). Artist, show (as the album), year, song title and cover come from the recording.
+Whole concerts from the [Live Music Archive](https://archive.org/details/etree), a part of the Internet Archive.
+This plugin searches them from the Import tab of [Ametone](https://ametone.com).
 
-The Live Music Archive holds live recordings by bands that allow taping and non-commercial trading of their shows. Search by band, venue or date ("grateful dead cornell 1977"); each matching show lists its songs. Each song comes as its best public file: the lossless original when it is open, else archive.org's MP3 copy. Shows archive.org keeps stream-only cannot be downloaded and are left out.
+## What You Find There
 
-These recordings carry no formal licence: they are shared by the bands' permission, for personal listening. Whether to install this plugin is yours to decide; Ametone does not come with it.
+Live recordings of bands that let their audience tape and trade their shows: a lot of rock, jam bands, folk and bluegrass,
+often many evenings of the same tour. The Grateful Dead are the best known of them.
 
-Install: **Settings › Plugins › Add**, with this repository's link. archive.org's APIs are free and need no key.
+## Use It
+
+Open **Settings › Plugins**, press **Add Plugin** and paste this link:
+
+```
+https://github.com/ametone-app/ametone-livemusic
+```
+
+Then open **Import** and choose **Live Music Archive**.
+
+- **Search** for a band, a place or a date, such as `grateful dead cornell 1977`. Every show lists its songs.
+- **Paste a link** to a show or to one of its songs.
+
+Artist, song title, year and cover come along, and the show becomes the album. Songs are lossless where the archive offers
+that, otherwise MP3. Shows that can only be streamed are left out.
+
+## Good to Know
+
+These recordings have no formal licence. The bands allow them for personal listening, not for anything commercial. That is
+why Ametone does not bring this plugin along, and adding it is your choice.
